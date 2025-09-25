@@ -1,0 +1,31 @@
+.button {
+    cursor: pointer;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 0.8rem;
+    margin: 3.2rem 0;
+    transition: .3s ease-in-out;
+}
+
+.button svg {
+    width: 2.8rem;
+    height: 2.8rem;
+}
+
+.button:hover {
+    opacity: 0.9;
+}
+
+.red {
+    background-color: var(--error);
+    color: var(--text-over-error);
+}
+
+.green {
+    background-color: var(--primary);
+    color: var(--text-over-primary);
+}
